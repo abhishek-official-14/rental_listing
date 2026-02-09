@@ -1,0 +1,199 @@
+.uploadContainer {
+  margin-bottom: 24px;
+}
+
+.uploadArea {
+  border: 2px dashed;
+  border-color: #B0BEC5;
+  border-radius: 16px;
+  padding: 40px 24px;
+  text-align: center;
+  background: rgba(240, 242, 245, 0.5);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.uploadArea:hover {
+  border-color: #2E7D32;
+  background: rgba(46, 125, 50, 0.05);
+  transform: translateY(-2px);
+}
+
+.uploadArea.dragging {
+  border-color: #2E7D32;
+  background: rgba(46, 125, 50, 0.1);
+  border-style: solid;
+}
+
+.uploadIcon {
+  font-size: 64px !important;
+  color: #2E7D32;
+  margin-bottom: 16px;
+  opacity: 0.8;
+  transition: all 0.3s ease;
+}
+
+.uploadArea:hover .uploadIcon {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+.uploadTitle {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #2C3E50;
+  margin-bottom: 8px;
+}
+
+.uploadDescription {
+  color: #546E7A;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.uploadButton {
+  background: linear-gradient(135deg, #2E7D32 0%, #4CAF50 100%) !important;
+  color: white !important;
+  border-radius: 8px !important;
+  padding: 10px 24px !important;
+  font-weight: 600 !important;
+  transition: all 0.3s ease !important;
+  box-shadow: 0 4px 15px rgba(46, 125, 50, 0.2) !important;
+}
+
+.uploadButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(46, 125, 50, 0.3) !important;
+}
+
+.uploadButton:disabled {
+  background: #CFD8DC !important;
+  color: #90A4AE !important;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+.imageCounter {
+  display: block;
+  margin-top: 12px;
+  font-size: 0.875rem;
+  color: #546E7A;
+}
+
+.previewSection {
+  margin-top: 32px;
+}
+
+.previewTitle {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #2C3E50;
+  margin-bottom: 16px;
+}
+
+.previewGrid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+}
+
+@media (max-width: 768px) {
+  .previewGrid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  }
+}
+
+.previewItem {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.previewItem:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.previewImage {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.previewItem:hover .previewImage {
+  transform: scale(1.05);
+}
+
+.removeButton {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: rgba(244, 67, 54, 0.9) !important;
+  color: white !important;
+  width: 32px !important;
+  height: 32px !important;
+  transition: all 0.3s ease !important;
+}
+
+.removeButton:hover {
+  background: #D32F2F !important;
+  transform: scale(1.1);
+}
+
+.imageInfo {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+  padding: 12px 8px 8px;
+  color: white;
+  font-size: 0.75rem;
+  transform: translateY(100%);
+  transition: transform 0.3s ease;
+}
+
+.previewItem:hover .imageInfo {
+  transform: translateY(0);
+}
+
+.fileName {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-weight: 500;
+}
+
+.fileSize {
+  opacity: 0.8;
+  font-size: 0.625rem;
+  margin-top: 2px;
+}
+
+.errorMessage {
+  color: #F44336;
+  font-size: 0.875rem;
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.warningMessage {
+  color: #FF9800;
+  font-size: 0.875rem;
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}

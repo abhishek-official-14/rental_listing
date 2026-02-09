@@ -1,0 +1,225 @@
+.dialog {
+  border-radius: 20px;
+}
+
+.dialogPaper {
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.dialogTitle {
+  background: linear-gradient(135deg, #2E7D32 0%, #4CAF50 100%);
+  color: white;
+  padding: 24px;
+}
+
+.dialogTitleText {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.propertyInfo {
+  background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 24px;
+  border-left: 4px solid #2E7D32;
+}
+
+.propertyTitle {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #2C3E50;
+  margin-bottom: 4px;
+}
+
+.propertyLocation {
+  font-size: 0.875rem;
+  color: #546E7A;
+  margin-bottom: 8px;
+}
+
+.propertyPrice {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #2E7D32;
+}
+
+.form {
+  padding: 0;
+}
+
+.formGroup {
+  margin-bottom: 24px;
+}
+
+.formRow {
+  display: grid;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+@media (min-width: 600px) {
+  .formRow {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.formField :global(.MuiOutlinedInput-root) {
+  border-radius: 8px;
+}
+
+.formField :global(.MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline) {
+  border-color: rgba(46, 125, 50, 0.5);
+}
+
+.formField :global(.MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline) {
+  border-color: #2E7D32;
+  border-width: 2px;
+}
+
+.datePicker {
+  width: 100%;
+}
+
+.datePicker :global(.MuiOutlinedInput-root) {
+  border-radius: 8px;
+}
+
+.messageField :global(.MuiOutlinedInput-root) {
+  border-radius: 8px;
+  min-height: 120px;
+}
+
+.messageField :global(.MuiOutlinedInput-root textarea) {
+  min-height: 100px;
+}
+
+.errorAlert {
+  border-radius: 8px;
+  margin-bottom: 24px;
+}
+
+.successAlert {
+  border-radius: 8px;
+  margin-bottom: 24px;
+  background: rgba(76, 175, 80, 0.1);
+  border-left: 4px solid #4CAF50;
+}
+
+.actions {
+  padding: 24px;
+  padding-top: 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.cancelButton {
+  border: 2px solid rgba(0, 0, 0, 0.12);
+  color: #546E7A;
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.cancelButton:hover {
+  border-color: #546E7A;
+  background: rgba(84, 110, 122, 0.05);
+}
+
+.submitButton {
+  background: linear-gradient(135deg, #2E7D32 0%, #4CAF50 100%);
+  color: white;
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(46, 125, 50, 0.2);
+}
+
+.submitButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(46, 125, 50, 0.3);
+}
+
+.submitButton:disabled {
+  background: #CFD8DC;
+  color: #90A4AE;
+  transform: none;
+  box-shadow: none;
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+.confirmation {
+  text-align: center;
+  padding: 40px 24px;
+}
+
+.confirmationIcon {
+  font-size: 64px;
+  color: #4CAF50;
+  margin-bottom: 24px;
+}
+
+.confirmationTitle {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #2C3E50;
+  margin-bottom: 16px;
+}
+
+.confirmationMessage {
+  color: #546E7A;
+  margin-bottom: 32px;
+  line-height: 1.6;
+}
+
+.terms {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.termsText {
+  font-size: 0.75rem;
+  color: #546E7A;
+  text-align: center;
+}
+
+.termsLink {
+  color: #2E7D32;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.termsLink:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .dialogTitle {
+    padding: 20px;
+  }
+  
+  .dialogTitleText {
+    font-size: 1.25rem;
+  }
+  
+  .actions {
+    padding: 20px;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .cancelButton,
+  .submitButton {
+    width: 100%;
+  }
+}

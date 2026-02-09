@@ -1,0 +1,203 @@
+.filtersContainer {
+  background: linear-gradient(135deg, #FFFFFF 0%, #F8FAFC 100%);
+  border-radius: 20px;
+  padding: 32px;
+  margin-bottom: 40px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 32px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid rgba(46, 125, 50, 0.1);
+}
+
+.headerIcon {
+  color: #2E7D32;
+  font-size: 1.75rem !important;
+}
+
+.headerTitle {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #2C3E50;
+  margin: 0;
+}
+
+.filterGrid {
+  gap: 24px;
+}
+
+.searchField {
+  background: white;
+  border-radius: 12px;
+}
+
+.searchField :global(.MuiOutlinedInput-root) {
+  border-radius: 12px;
+}
+
+.searchField :global(.MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline) {
+  border-color: rgba(46, 125, 50, 0.5);
+}
+
+.searchField :global(.MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline) {
+  border-color: #2E7D32;
+  border-width: 2px;
+}
+
+.searchIcon {
+  color: #546E7A;
+}
+
+.filterControl {
+  width: 100%;
+}
+
+.filterLabel {
+  color: #2C3E50 !important;
+  font-weight: 500 !important;
+  margin-bottom: 8px !important;
+}
+
+.selectField {
+  background: white;
+  border-radius: 12px;
+}
+
+.selectField :global(.MuiOutlinedInput-root) {
+  border-radius: 12px;
+}
+
+.priceSection {
+  margin-top: 8px;
+}
+
+.priceLabel {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.priceTitle {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #2C3E50;
+}
+
+.priceRange {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #2E7D32;
+  background: rgba(46, 125, 50, 0.1);
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+.priceSlider {
+  margin: 0 8px;
+}
+
+.priceSlider :global(.MuiSlider-thumb) {
+  width: 20px;
+  height: 20px;
+  background: white;
+  border: 3px solid #2E7D32;
+  box-shadow: 0 2px 8px rgba(46, 125, 50, 0.3);
+}
+
+.priceSlider :global(.MuiSlider-track) {
+  background: linear-gradient(90deg, #2E7D32, #4CAF50);
+  height: 6px;
+  border-radius: 3px;
+}
+
+.priceSlider :global(.MuiSlider-rail) {
+  height: 6px;
+  opacity: 0.3;
+  background: #B0BEC5;
+}
+
+.sliderMarks {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+}
+
+.sliderMark {
+  font-size: 0.75rem;
+  color: #546E7A;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.resetButton {
+  border: 2px solid rgba(0, 0, 0, 0.12) !important;
+  color: #546E7A !important;
+  border-radius: 8px !important;
+  padding: 10px 24px !important;
+  font-weight: 600 !important;
+  transition: all 0.3s ease !important;
+}
+
+.resetButton:hover {
+  border-color: #546E7A !important;
+  background: rgba(84, 110, 122, 0.05) !important;
+  transform: translateY(-1px);
+}
+
+.applyButton {
+  background: linear-gradient(135deg, #2E7D32 0%, #4CAF50 100%) !important;
+  color: white !important;
+  border-radius: 8px !important;
+  padding: 10px 32px !important;
+  font-weight: 600 !important;
+  transition: all 0.3s ease !important;
+  box-shadow: 0 4px 15px rgba(46, 125, 50, 0.2) !important;
+}
+
+.applyButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(46, 125, 50, 0.3) !important;
+}
+
+@media (max-width: 768px) {
+  .filtersContainer {
+    padding: 24px;
+    margin-bottom: 32px;
+  }
+  
+  .header {
+    margin-bottom: 24px;
+  }
+  
+  .headerTitle {
+    font-size: 1.25rem;
+  }
+  
+  .filterGrid {
+    gap: 16px;
+  }
+  
+  .actions {
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .resetButton,
+  .applyButton {
+    width: 100%;
+  }
+}

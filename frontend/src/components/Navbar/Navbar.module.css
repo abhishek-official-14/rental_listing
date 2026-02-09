@@ -1,0 +1,137 @@
+.navbar {
+  background: linear-gradient(135deg, #2E7D32 0%, #1B5E20 100%);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1100;
+}
+
+.navContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.navBrand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.navBrand:hover {
+  transform: scale(1.02);
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.navBrandIcon {
+  font-size: 2rem;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+.navMenu {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.navLink {
+  color: rgba(255, 255, 255, 0.9) !important;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.navLink:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: white !important;
+  transform: translateY(-1px);
+}
+
+.navLink.active {
+  background: rgba(255, 255, 255, 0.15);
+  color: white !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.authButtons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.loginButton {
+  border-color: rgba(255, 255, 255, 0.5) !important;
+  color: white !important;
+  transition: all 0.3s ease !important;
+}
+
+.loginButton:hover {
+  border-color: white !important;
+  background: rgba(255, 255, 255, 0.1) !important;
+  transform: translateY(-1px);
+}
+
+.registerButton {
+  background: white !important;
+  color: #2E7D32 !important;
+  transition: all 0.3s ease !important;
+}
+
+.registerButton:hover {
+  background: rgba(255, 255, 255, 0.9) !important;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+}
+
+.userAvatar {
+  background: linear-gradient(135deg, #4CAF50, #2E7D32) !important;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  transition: all 0.3s ease !important;
+}
+
+.userAvatar:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.mobileMenuButton {
+  color: white !important;
+}
+
+@media (max-width: 900px) {
+  .navMenu {
+    gap: 4px;
+  }
+  
+  .navLink {
+    padding: 6px 12px;
+    font-size: 0.875rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .navContainer {
+    padding: 0 16px;
+  }
+  
+  .navBrand {
+    font-size: 1.25rem;
+  }
+  
+  .authButtons {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
